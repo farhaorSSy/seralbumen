@@ -1,0 +1,25 @@
+{
+    "name": "Dustin Lawrence",
+    "age": 3,
+    "address": {
+        "street": "Maurice Shoal",
+        "city": "Mannview",
+        "state": "Alabama",
+        "zip": "98583"
+    },
+    "contact": {
+        "phone": "001-675-741-8963x5136",
+        "servicePhone": "800896487"
+    },
+    "birthday": "2022-22-11",
+    "ip": "1.189.1.63",
+    "foo": "bar",
+    "profile": {
+        "about": "So fly though more piece. Adult people employee guy marriage should.\nGo across avoid it child. Campaign who second nature where sort cold.",
+        "bio": "Great allow office response. Spring goal work east tell. Represent health difference speech draw.\nAgree one help positive. Even subject reality."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
