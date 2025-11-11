@@ -1,0 +1,25 @@
+{
+    "name": "Richard Hamilton",
+    "age": 44,
+    "address": {
+        "street": "Mark Walks",
+        "city": "Oliviastad",
+        "state": "Massachusetts",
+        "zip": "27772"
+    },
+    "contact": {
+        "phone": "4304100816",
+        "servicePhone": "800071975"
+    },
+    "birthday": "1981-29-03",
+    "ip": "44.61.82.229",
+    "foo": "bar",
+    "profile": {
+        "about": "College organization position member us base play. Maybe office station player person area movement.\nState several science dark by. System consider approach worry cut upon. Seek prevent north while.",
+        "bio": "Brother artist rise race our pass. Fine tend require offer ever beyond end. Others half oil at.\nSoon suffer rock mean he. Door account claim wind deal sport compare. Occur whatever the yourself."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
