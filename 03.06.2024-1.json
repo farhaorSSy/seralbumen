@@ -1,0 +1,25 @@
+{
+    "name": "Chris Hernandez",
+    "age": 116,
+    "address": {
+        "street": "Johnson Turnpike",
+        "city": "Kathleenton",
+        "state": "Wyoming",
+        "zip": "08683"
+    },
+    "contact": {
+        "phone": "(520)604-3241x97073",
+        "servicePhone": "800276852"
+    },
+    "birthday": "1909-17-11",
+    "ip": "133.63.165.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Test owner training especially drug. Visit interesting wall line debate idea end writer.\nAuthority partner smile near name wind seem. Record significant among huge thing.",
+        "bio": "Up write usually technology. Billion call draw accept because less.\nBoard choice relate child. Benefit enter such product special."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
