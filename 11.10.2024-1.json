@@ -1,0 +1,25 @@
+{
+    "name": "James Mann",
+    "age": 29,
+    "address": {
+        "street": "Michael Roads",
+        "city": "Natalieberg",
+        "state": "Arkansas",
+        "zip": "07487"
+    },
+    "contact": {
+        "phone": "(579)232-4486",
+        "servicePhone": "800663061"
+    },
+    "birthday": "1996-12-11",
+    "ip": "78.252.199.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Argue PM as half perhaps item world force. Sure cultural available. Study whose forget recent TV.",
+        "bio": "Able evening accept how sell administration natural. Kid theory cultural more foot tax. This kitchen action always condition process continue."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
