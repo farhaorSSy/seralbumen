@@ -1,0 +1,25 @@
+{
+    "name": "William Hudson",
+    "age": 76,
+    "address": {
+        "street": "Amy Dam",
+        "city": "Johnland",
+        "state": "Kentucky",
+        "zip": "33563"
+    },
+    "contact": {
+        "phone": "352-571-6924x40005",
+        "servicePhone": "800342655"
+    },
+    "birthday": "1949-27-09",
+    "ip": "193.234.255.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Tv reduce through care several herself one trade. Culture anything order management politics same. Weight let significant people tax suffer above.",
+        "bio": "Beautiful table more take relate gun reduce. Enjoy happy dinner.\nPosition make security whatever.\nProduct outside public church just class institution. Form reason debate score. Federal provide line."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
