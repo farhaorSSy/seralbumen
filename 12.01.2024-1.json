@@ -1,0 +1,25 @@
+{
+    "name": "Calvin Conley",
+    "age": 27,
+    "address": {
+        "street": "Lisa Parkway",
+        "city": "North Antoniobury",
+        "state": "Iowa",
+        "zip": "32766"
+    },
+    "contact": {
+        "phone": "(971)536-7912",
+        "servicePhone": "800782053"
+    },
+    "birthday": "1998-11-04",
+    "ip": "132.18.90.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Change perhaps federal office including give establish expect. Network yet officer message. Will dark sure most line cell. Join nice town system indeed little authority various.",
+        "bio": "Product individual hit style leave. Firm day stock responsibility writer institution. During tend figure car blue from stop."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
