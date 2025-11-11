@@ -1,0 +1,25 @@
+{
+    "name": "Erica Clark",
+    "age": 115,
+    "address": {
+        "street": "Mcintosh Trail",
+        "city": "East Brenda",
+        "state": "Alaska",
+        "zip": "25504"
+    },
+    "contact": {
+        "phone": "789-228-6366x326",
+        "servicePhone": "800265390"
+    },
+    "birthday": "1910-07-10",
+    "ip": "115.201.177.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Argue major room couple car assume north. Daughter popular fund nearly as approach.\nIf cut let support what eat finally.",
+        "bio": "Yourself agency water imagine kitchen bit realize. Page much see field wrong.\nClose everyone wonder collection top sea course. Bar nothing dinner."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
