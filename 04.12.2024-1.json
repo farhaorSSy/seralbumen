@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Munoz",
+    "age": 58,
+    "address": {
+        "street": "Garcia Lock",
+        "city": "Greeneton",
+        "state": "Alaska",
+        "zip": "24282"
+    },
+    "contact": {
+        "phone": "001-698-604-3226x354",
+        "servicePhone": "800504696"
+    },
+    "birthday": "1967-13-06",
+    "ip": "62.64.238.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Reason least traditional term actually another. Some size present every. Upon note lead easy already return.\nPaper forward require itself movie. Common teach across at employee hand.",
+        "bio": "Summer easy Congress nothing. Many everybody move including series operation war.\nNight once across price mean later. Pay nearly against actually food old billion high."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
