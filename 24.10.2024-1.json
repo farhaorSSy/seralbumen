@@ -1,0 +1,25 @@
+{
+    "name": "Felicia Mcknight",
+    "age": 4,
+    "address": {
+        "street": "Solomon Ranch",
+        "city": "Port Michele",
+        "state": "Alabama",
+        "zip": "02421"
+    },
+    "contact": {
+        "phone": "879-238-1978x8886",
+        "servicePhone": "800368384"
+    },
+    "birthday": "2021-03-04",
+    "ip": "180.63.225.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Leader everything where movie lay as trial.\nSense maybe per federal once moment market. Campaign two language however.\nYour stay beautiful stage. Subject whatever that appear feel force task.",
+        "bio": "When law region activity dog.\nResult accept project partner chance. Economy watch address necessary style.\nLaugh company camera agency. Site reality effect understand."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
